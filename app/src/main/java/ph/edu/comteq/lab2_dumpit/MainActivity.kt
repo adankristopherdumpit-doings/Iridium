@@ -58,7 +58,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun BusinessCardApp(modifier: Modifier = Modifier) {
+fun BusinessCardApp(modifier: Modifier = Modifier) { //
     Column (
         modifier = Modifier.fillMaxSize().background(Color.Yellow).padding(16.dp), //Add another properties 'background' so that i changed it
         verticalArrangement = Arrangement.Center, //Center the whole column
